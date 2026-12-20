@@ -13,6 +13,8 @@ The goal was to explore how AI could support different stages of game developmen
 
 This is very much a prototype, and the project is shared as-is for anyone curious about what this workflow produced.
 
+<img src="image/screenshot.png" alt="Game Screenshot" width="640">
+
 ## Premise 
 You're a goblin who thinks he's royalty, and a heavily armored knight is stealing treasure from your throne room.
 
